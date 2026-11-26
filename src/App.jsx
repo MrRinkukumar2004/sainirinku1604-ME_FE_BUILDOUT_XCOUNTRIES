@@ -8,7 +8,7 @@ function App() {
      fetch("https://xcountries-backend.labs.crio.do/all")
       .then((res) => res.json())
       .then((data) => setCountrys(data))
-      .catch((error) => console.error(error));
+      .catch((error) => console.error("Error fetching data:", error));
   }, []);
 
   return (
